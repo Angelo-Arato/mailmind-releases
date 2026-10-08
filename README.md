@@ -3,8 +3,10 @@
 [Scarica l'ultima versione pubblicata](https://github.com/Angelo-Arato/mailmind-releases/releases/latest).
 
 La release pubblica attuale è **0.5.6** (Mac e Windows). La **0.5.7**, con gli
-aggiornamenti di sicurezza e la prima build Linux, è in preparazione; non è
-ancora distribuita come aggiornamento completo.
+aggiornamenti di sicurezza e la prima build Linux, è in bozza con i pacchetti
+Mac e Linux verificati. GitHub blocca ancora la compilazione Windows per un
+problema di pagamenti o limite di spesa dell'account. La bozza è visibile solo
+agli account autorizzati; non è ancora distribuita come aggiornamento completo.
 
 Distribuito da **Phaenomena Srl**. Contatto privacy e sicurezza:
 **arato@phaenomena.it**. Questo repository contiene gli installer ufficiali;
@@ -18,8 +20,10 @@ il repository di sviluppo dell'applicazione è privato.
 | Linux x64, dalla 0.5.7 | `MailMind_Linux_x64_VERSION.AppImage` |
 
 Su Mac apri il DMG e trascina **MailMind.app** in **Applicazioni**. Su Windows
-apri l'installer. Su Linux rendi eseguibile l'AppImage e avviala; la build usa
-Debian 12 x64 (glibc 2.36). Nella 0.5.7 l'anteprima STEP/STP è sospesa
+apri l'installer. Le build Mac 0.5.7 richiedono macOS 15 o successivo.
+Su Linux rendi eseguibile l'AppImage e avviala; la build usa Debian 12 x64
+(glibc 2.36). Per la lettura vocale servono Speech Dispatcher, una voce e
+un'uscita audio configurati sul sistema. Nella 0.5.7 l'anteprima STEP/STP è sospesa
 per vulnerabilità nelle dipendenze native: puoi salvare il file e aprirlo
 con un programma CAD aggiornato. Le altre anteprime restano disponibili.
 
